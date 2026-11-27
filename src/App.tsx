@@ -1,8 +1,8 @@
 import { useMemo, useState } from "react";
 import {
-  Activity, ArrowDownRight, ArrowUpRight, Bell, CalendarDays, Check,
-  ChevronDown, ChevronLeft, ChevronRight, CircleHelp, Clock3, Command,
-  FileText, Filter, LayoutDashboard, Link2, Menu, MessageCircle,
+  Activity, ArrowUpRight, Bell, CalendarDays, Check,
+  ChevronDown, ChevronRight, CircleHelp, Clock3,
+  FileText, Filter, LayoutDashboard, Link2, Menu,
   MoreHorizontal, Plus, Search, Send, Settings2, Sparkles, X,
 } from "lucide-react";
 
