@@ -98,7 +98,7 @@ function App() {
 
         <div className="page-content">
           <section className="welcome-row">
-            <div><div className="eyebrow"><span className="eyebrow-line"/>ПОНЕДЕЛЬНИК, 28 НОЯБРЯ</div><h1>Добрый день <span className="wave">✳</span></h1><p className="page-subtitle">Вот что происходит с вашим контентом сегодня.</p></div>
+            <div><div className="eyebrow"><span className="eyebrow-line"/>СУББОТА, 28 НОЯБРЯ</div><h1>Добрый день <span className="wave">✳</span></h1><p className="page-subtitle">Вот что происходит с вашим контентом сегодня.</p></div>
             <button className="primary-button" onClick={() => setModalOpen(true)}><Plus size={17}/>Создать публикацию</button>
           </section>
 
@@ -120,7 +120,7 @@ function App() {
             </div>
 
             <div className="right-column">
-              <section className="panel calendar-panel"><div className="panel-heading compact"><div><h2>Ближайшие планы</h2><p>28 ноября — 4 декабря</p></div><button className="icon-button" aria-label="Открыть календарь"><CalendarDays size={17}/></button></div><div className="mini-calendar"><div className="calendar-week">{["ПН","ВТ","СР","ЧТ","ПТ","СБ","ВС"].map((day,i)=><span key={day} className={i===0?"today-label":""}>{day}</span>)}</div><div className="calendar-days">{[28,29,30,1,2,3,4].map((day,i)=><button key={i} className={i===0?"today":i===1?"has-event":""}>{day}{(i===0||i===1)&&<i/>}</button>)}</div></div><div className="calendar-note"><span className="calendar-note-dot"/><span>Сегодня</span><strong>2 публикации запланировано</strong></div></section>
+              <section className="panel calendar-panel"><div className="panel-heading compact"><div><h2>Ближайшие планы</h2><p>28 ноября — 4 декабря</p></div><button className="icon-button" aria-label="Открыть календарь"><CalendarDays size={17}/></button></div><div className="mini-calendar"><div className="calendar-week">{["СБ","ВС","ПН","ВТ","СР","ЧТ","ПТ"].map((day,i)=><span key={day} className={i===0?"today-label":""}>{day}</span>)}</div><div className="calendar-days">{[28,29,30,1,2,3,4].map((day,i)=><button key={i} className={i===0?"today":i===1?"has-event":""}>{day}{(i===0||i===1)&&<i/>}</button>)}</div></div><div className="calendar-note"><span className="calendar-note-dot"/><span>Сегодня</span><strong>2 публикации запланировано</strong></div></section>
               <section className="connect-card"><div className="connect-top"><div className="connect-symbol"><Link2 size={18}/></div><span className="connect-label">ЕЩЁ ОДИН ШАГ</span></div><h3>Подключите свои каналы</h3><p>Объедините площадки, чтобы управлять контентом из одного окна.</p><button onClick={() => setNotice("Подключение аккаунтов появится после настройки OAuth")}>Подключить канал <ArrowUpRight size={14}/></button><div className="connect-decoration"><div/><div/><div/></div></section>
               <section className="tip-card"><div className="tip-icon"><Sparkles size={15}/></div><div><strong>Небольшой совет</strong><p>Планируйте публикации заранее, чтобы сохранять регулярность и не терять идеи.</p></div></section>
             </div>
